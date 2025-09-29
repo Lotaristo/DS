@@ -1,0 +1,27 @@
+# FastAPI и веб-сервер
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+
+# Машинное обучение и обработка данных
+scikit-learn==1.3.2
+joblib==1.3.2
+numpy==1.24.3
+pandas==2.0.3
+
+# Обработка текста и эмбеддинги
+sentence-transformers==2.2.2
+transformers==4.35.2
+torch==2.1.1
+
+# Дополнительные зависимости
+pydantic==2.5.0
+python-multipart==0.0.6
+
+# Логирование и мониторинг
+python-json-logger==2.0.7
+
+# Опциональные зависимости для разработки
+pytest==7.4.3
+pytest-asyncio==0.21.1
+httpx==0.25.2
+
